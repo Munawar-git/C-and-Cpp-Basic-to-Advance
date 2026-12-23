@@ -2,6 +2,7 @@
 
 void sayHi(char *name);
 
+
 int main()
 { 
   sayHi("John");

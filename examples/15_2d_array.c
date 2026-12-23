@@ -7,6 +7,6 @@ int main()
         {3, 4},
         {5, 6}};
 
-    printf("pos(0,1): %d\n", pos[0][1]);
+    printf("pos(2,1): %d\n", pos[2][1]);
     return 0;
 }

@@ -2,7 +2,7 @@
 
 int main()
 {
-    int index = 1;
+    int index = 6;
     while (index <= 5)
     {
         printf("%d\n", index);

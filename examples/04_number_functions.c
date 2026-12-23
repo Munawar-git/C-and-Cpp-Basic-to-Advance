@@ -26,7 +26,7 @@ int main()
     printf("Integer part: %f\n", int_part);
     printf("Fractional part: %f\n\n", frac_part);
 
-    double pi = 3.14159265358979323846;
+    const double pi = 3.14159265358979323846;
     printf("sin: %f\n",sin(pi/2));
     printf("cos: %f\n",cos(pi));
     printf("tan: %f\n",tan(pi/4));

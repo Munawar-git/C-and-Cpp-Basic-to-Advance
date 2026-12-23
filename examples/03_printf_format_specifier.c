@@ -12,7 +12,7 @@ int main()
     // syntax
     // printf("some text <format-specifier> some text",variable-name);
     printf("%s's age is %d.\n",name, age);
-    printf("He is %0.1f feet tall .\n",height);
+    printf("He is %0.3f feet tall .\n",height);
     printf("He got %c Grade in exams.\n",grade);
         
     return 0;
